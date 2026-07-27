@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kenny's Auto Clinic | Honest Auto Repair &amp; Second Opinions in Lakeland, FL</title>
+<meta name="description" content="Kenny's Auto Clinic is a husband-and-wife auto repair shop in Lakeland, FL. Honest diagnostics, second opinions, cooling &amp; radiator service, and everyday repair. Rated 4.9 stars across 129 Google reviews.">
+
+<!-- DEMO: remove noindex when site goes live -->
+<meta name="robots" content="noindex">
+
+<!-- Open Graph / social preview -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Kenny's Auto Clinic | Honest Auto Repair in Lakeland, FL">
+<meta property="og:description" content="The shop families in Lakeland trust with their kids' cars. Honest diagnostics, real second opinions, and repair done right. 4.9 stars, 129 Google reviews.">
+<meta property="og:url" content="https://wilsonramstead.github.io/kennys-auto-clinic/">
+<meta property="og:image" content="https://images.unsplash.com/photo-1567251845299-f59a7e748228?auto=format&fit=crop&w=1200&q=80">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Kenny's Auto Clinic | Honest Auto Repair in Lakeland, FL">
+<meta name="twitter:description" content="Honest diagnostics, real second opinions, and repair done right. 4.9 stars, 129 Google reviews.">
+<meta name="twitter:image" content="https://images.unsplash.com/photo-1567251845299-f59a7e748228?auto=format&fit=crop&w=1200&q=80">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Averia+Serif+Libre:wght@300;400;700&family=Cagliostro&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --ink:#2a211b;
+    --ink-soft:#57493d;
+    --clay:#c04a2b;
+    --clay-deep:#9a371e;
+    --clay-tint:#f6e2d9;
+    --sage:#43705c;
+    --sage-deep:#345748;
+    --sage-tint:#e6efe8;
+    --honey:#d99a3f;
+    --honey-deep:#b3791d;
+    --cream:#f6efe4;
+    --cream-2:#fbf6ed;
+    --card:#fffdf9;
+    --line:rgba(42,33,27,.14);
+    --line-soft:rgba(42,33,27,.08);
+    --shadow:0 1px 2px rgba(42,33,27,.06),0 10px 30px rgba(42,33,27,.08);
+    --shadow-lg:0 20px 50px rgba(52,87,72,.20);
+    --maxw:1140px;
+    --radius:16px;
+  }
+
+  *{box-sizing:border-box}
+  html,body{overflow-x:clip}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"Averia Serif Libre",Georgia,"Times New Roman",serif;
+    color:var(--ink);
+    background:var(--cream);
+    line-height:1.66;
+    font-size:17px;
+    font-weight:400;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,h4{font-family:"Cagliostro",Georgia,serif;font-weight:400;line-height:1.12;margin:0;color:var(--ink);text-wrap:balance;letter-spacing:.005em}
+  p{margin:0}
+  a{color:inherit}
+  img{max-width:100%;display:block}
+
+  .wrap{width:100%;max-width:var(--maxw);margin-inline:auto;padding-left:clamp(18px,5vw,40px);padding-right:clamp(18px,5vw,40px)}
+  .eyebrow{
+    font-family:"Averia Serif Libre",serif;font-weight:700;letter-spacing:.16em;text-transform:uppercase;
+    font-size:.72rem;color:var(--sage);display:inline-flex;align-items:center;gap:.5em;
+  }
+  .eyebrow::before{content:"";width:26px;height:2px;background:var(--clay);border-radius:2px}
+
+  /* ---------- Buttons ---------- */
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:.55em;
+    font-family:"Averia Serif Libre",serif;font-weight:700;font-size:1rem;
+    padding-top:.8em;padding-bottom:.8em;padding-left:1.35em;padding-right:1.35em;
+    border-radius:999px;text-decoration:none;border:2px solid transparent;
+    cursor:pointer;transition:transform .15s ease,box-shadow .15s ease,background .15s ease;
+    line-height:1;white-space:nowrap;
+  }
+  .btn svg{width:1.05em;height:1.05em;flex:none}
+  .btn-primary{background:var(--clay);color:#fff;box-shadow:0 6px 18px rgba(154,55,30,.28)}
+  .btn-primary:hover{background:var(--clay-deep);transform:translateY(-2px)}
+  .btn-honey{background:var(--honey);color:var(--ink);box-shadow:0 6px 18px rgba(179,121,29,.3)}
+  .btn-honey:hover{background:#e6ac52;transform:translateY(-2px)}
+  .btn-ghost{background:transparent;color:var(--sage);border-color:rgba(67,112,92,.4)}
+  .btn-ghost:hover{background:var(--sage-tint);border-color:var(--sage)}
+  a:focus-visible,.btn:focus-visible{outline:3px solid var(--honey);outline-offset:3px}
+
+  /* ---------- Header ---------- */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(246,239,228,.93);backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line-soft);
+  }
+  .navbar{display:flex;align-items:center;justify-content:space-between;gap:14px;padding-top:12px;padding-bottom:12px}
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none;min-width:0}
+  .brand-mark{
+    flex:none;width:46px;height:46px;border-radius:13px;background:var(--clay);
+    display:grid;place-items:center;color:var(--cream-2);box-shadow:inset 0 0 0 2px rgba(217,154,63,.4);
+  }
+  .brand-mark svg{width:26px;height:26px}
+  .brand-text{display:flex;flex-direction:column;min-width:0}
+  .brand-name{
+    font-family:"Cagliostro",serif;font-weight:400;font-size:1.24rem;color:var(--ink);
+    line-height:1.04;white-space:normal;letter-spacing:.01em;
+  }
+  .brand-sub{font-size:.7rem;letter-spacing:.13em;text-transform:uppercase;color:var(--sage);font-weight:700;font-family:"Averia Serif Libre",serif}
+  .nav-links{display:flex;align-items:center;gap:28px}
+  .nav-links a{text-decoration:none;font-weight:400;font-size:.98rem;color:var(--ink-soft)}
+  .nav-links a:hover{color:var(--clay)}
+  .nav-cta{display:flex;align-items:center;gap:10px}
+
+  /* ---------- Hero ---------- */
+  .hero{position:relative;overflow:hidden;background:var(--clay-deep)}
+  .hero-media{position:absolute;inset:0}
+  .hero-media img{width:100%;height:100%;object-fit:cover;object-position:center}
+  .hero-media::after{
+    content:"";position:absolute;inset:0;
+    background:linear-gradient(102deg,rgba(42,33,27,.95) 0%,rgba(56,42,32,.86) 42%,rgba(154,55,30,.42) 100%);
+  }
+  .hero-inner{position:relative;z-index:2;padding-top:clamp(58px,9vw,104px);padding-bottom:clamp(58px,9vw,104px)}
+  .hero-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:28px;max-width:680px}
+  .hero .badge{
+    display:inline-flex;align-items:center;gap:10px;background:rgba(255,253,249,.14);
+    border:1px solid rgba(255,253,249,.28);color:#fff;padding-top:.5em;padding-bottom:.5em;padding-left:.9em;padding-right:.9em;border-radius:999px;
+    font-size:.9rem;font-weight:400;
+  }
+  .hero .badge .stars{color:var(--honey);letter-spacing:1px}
+  .hero h1{color:#fff;font-size:clamp(2.4rem,6.2vw,3.9rem);font-weight:400;letter-spacing:.01em;line-height:1.05}
+  .hero h1 .accent{color:var(--honey)}
+  .hero-lede{color:rgba(255,253,249,.92);font-size:clamp(1.05rem,2.4vw,1.24rem);max-width:40ch}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:14px}
+  .hero-meta{display:flex;flex-wrap:wrap;gap:10px 22px;color:rgba(255,253,249,.84);font-size:.96rem;font-weight:400}
+  .hero-meta span{display:inline-flex;align-items:center;gap:.5em;min-width:0}
+  .hero-meta svg{width:1.05em;height:1.05em;color:var(--honey);flex:none}
+
+  /* ---------- Trust strip ---------- */
+  .trust{background:var(--ink);color:var(--cream-2)}
+  .trust .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;padding-top:26px;padding-bottom:26px}
+  .trust-item{display:flex;flex-direction:column;gap:2px;min-width:0}
+  .trust-item .num{font-family:"Cagliostro",serif;font-weight:400;font-size:1.7rem;color:var(--honey);line-height:1}
+  .trust-item .lbl{font-size:.9rem;color:rgba(251,246,237,.8);font-weight:400}
+
+  /* ---------- Sections ---------- */
+  section{padding-top:clamp(56px,8vw,96px);padding-bottom:clamp(56px,8vw,96px)}
+  .sec-head{max-width:660px;margin-bottom:44px;display:flex;flex-direction:column;gap:16px}
+  .sec-head h2{font-size:clamp(2rem,4.6vw,2.9rem);font-weight:400}
+  .sec-head p{color:var(--ink-soft);font-size:1.08rem}
+
+  /* ---------- Services ---------- */
+  .services{background:var(--cream-2)}
+  .svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .svc{
+    background:var(--card);border:1px solid var(--line-soft);border-radius:var(--radius);
+    padding-top:26px;padding-bottom:26px;padding-left:24px;padding-right:24px;box-shadow:var(--shadow);position:relative;overflow:hidden;min-width:0;
+    transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease;
+  }
+  .svc::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--clay);transform:scaleY(0);transform-origin:top;transition:transform .22s ease}
+  .svc:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:var(--line)}
+  .svc:hover::before{transform:scaleY(1)}
+  .svc-icon{
+    width:52px;height:52px;border-radius:13px;background:var(--sage-tint);color:var(--sage);
+    display:grid;place-items:center;margin-bottom:16px;
+  }
+  .svc-icon svg{width:27px;height:27px}
+  .svc h3{font-family:"Averia Serif Libre",serif;font-weight:700;font-size:1.22rem;margin-bottom:8px;line-height:1.2}
+  .svc p{color:var(--ink-soft);font-size:.98rem}
+
+  /* ---------- Story ---------- */
+  .story .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(28px,5vw,64px);align-items:center}
+  .story-copy{display:flex;flex-direction:column;gap:18px;min-width:0}
+  .story-copy h2{font-size:clamp(2rem,4.6vw,2.9rem);font-weight:400}
+  .story-copy p{color:var(--ink-soft);font-size:1.06rem}
+  .cat-note{
+    display:flex;gap:14px;align-items:flex-start;background:var(--sage-tint);
+    border-left:4px solid var(--sage);border-radius:0 12px 12px 0;padding-top:16px;padding-bottom:16px;padding-left:18px;padding-right:18px;
+  }
+  .cat-note svg{width:26px;height:26px;color:var(--sage);flex:none;margin-top:2px}
+  .cat-note p{color:var(--sage-deep);font-weight:400}
+  .story-media{position:relative;min-width:0}
+  .story-media img{width:100%;height:100%;min-height:320px;object-fit:cover;border-radius:var(--radius);box-shadow:var(--shadow-lg)}
+  .story-media .stamp{
+    position:absolute;right:-14px;bottom:-14px;background:var(--honey);color:var(--ink);
+    font-family:"Cagliostro",serif;font-weight:400;border-radius:14px;padding-top:14px;padding-bottom:14px;padding-left:18px;padding-right:18px;line-height:1.05;
+    box-shadow:var(--shadow);text-align:center;
+  }
+  .story-media .stamp b{display:block;font-size:1.55rem;font-weight:400}
+  .story-media .stamp span{font-size:.72rem;letter-spacing:.09em;text-transform:uppercase;font-weight:700;font-family:"Averia Serif Libre",serif}
+
+  /* ---------- Gallery ---------- */
+  .gallery{background:var(--cream-2)}
+  .gallery .sec-head{margin-bottom:20px}
+  .placeholder-tag{
+    display:inline-flex;align-items:center;gap:.5em;font-size:.8rem;font-weight:700;color:var(--clay-deep);
+    background:var(--clay-tint);border:1px solid rgba(154,55,30,.22);padding-top:.35em;padding-bottom:.35em;padding-left:.8em;padding-right:.8em;border-radius:999px;
+    margin-bottom:36px;font-family:"Averia Serif Libre",serif;
+  }
+  .gal-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+  .gal-grid figure{margin:0;border-radius:14px;overflow:hidden;box-shadow:var(--shadow);position:relative;aspect-ratio:4/3;min-width:0}
+  .gal-grid img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease}
+  .gal-grid figure:hover img{transform:scale(1.06)}
+  .gal-grid figcaption{
+    position:absolute;left:0;right:0;bottom:0;padding-top:18px;padding-bottom:12px;padding-left:14px;padding-right:14px;color:#fff;font-weight:700;font-size:.92rem;
+    font-family:"Averia Serif Libre",serif;
+    background:linear-gradient(transparent,rgba(42,33,27,.86));
+  }
+
+  /* ---------- Testimonials ---------- */
+  .reviews{background:var(--sage-deep);color:var(--cream-2)}
+  .reviews .sec-head h2{color:#fff}
+  .reviews .sec-head p{color:rgba(251,246,237,.84)}
+  .reviews .eyebrow{color:var(--honey)}
+  .reviews .eyebrow::before{background:var(--honey)}
+  .rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .rev{
+    background:rgba(255,253,249,.07);border:1px solid rgba(255,253,249,.15);
+    border-radius:var(--radius);padding-top:28px;padding-bottom:28px;padding-left:26px;padding-right:26px;display:flex;flex-direction:column;gap:16px;min-width:0;
+  }
+  .rev .stars{color:var(--honey);letter-spacing:2px;font-size:1.05rem}
+  .rev blockquote{margin:0;font-size:1.05rem;line-height:1.6;color:#fff}
+  .rev .who{display:flex;align-items:center;gap:12px;margin-top:auto}
+  .rev .avatar{
+    width:42px;height:42px;border-radius:50%;background:var(--honey);color:var(--sage-deep);
+    display:grid;place-items:center;font-family:"Cagliostro",serif;font-weight:400;font-size:1.1rem;flex:none;
+  }
+  .rev .who b{display:block;color:#fff;font-size:.98rem;font-family:"Averia Serif Libre",serif;font-weight:700}
+  .rev .who span{font-size:.84rem;color:rgba(251,246,237,.72)}
+
+  /* ---------- Contact / location ---------- */
+  .contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,56px);align-items:center}
+  .contact-card{
+    background:var(--card);border:1px solid var(--line-soft);border-radius:var(--radius);
+    padding-top:clamp(26px,4vw,40px);padding-bottom:clamp(26px,4vw,40px);padding-left:clamp(26px,4vw,40px);padding-right:clamp(26px,4vw,40px);box-shadow:var(--shadow);display:flex;flex-direction:column;gap:22px;min-width:0;
+  }
+  .contact-card h2{font-size:clamp(1.8rem,4.2vw,2.5rem);font-weight:400}
+  .contact-list{display:flex;flex-direction:column;gap:16px}
+  .contact-row{display:flex;gap:14px;align-items:flex-start;min-width:0}
+  .contact-row .ic{width:42px;height:42px;border-radius:11px;background:var(--sage-tint);color:var(--sage);display:grid;place-items:center;flex:none}
+  .contact-row .ic svg{width:22px;height:22px}
+  .contact-row .t{font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;font-weight:700;color:var(--sage);font-family:"Averia Serif Libre",serif}
+  .contact-row a,.contact-row .v{font-size:1.06rem;font-weight:400;color:var(--ink);text-decoration:none;overflow-wrap:break-word}
+  .contact-row a:hover{color:var(--clay)}
+  .contact-row small{display:block;color:var(--ink-soft);font-weight:400;font-size:.9rem}
+  .contact-cta{display:flex;flex-wrap:wrap;gap:12px}
+  .map-wrap{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-lg);border:1px solid var(--line-soft);min-height:340px}
+  .map-wrap iframe{width:100%;height:100%;min-height:340px;border:0;display:block}
+
+  /* ---------- Footer ---------- */
+  footer.site{background:var(--ink);color:rgba(251,246,237,.76);padding-top:44px;padding-bottom:44px}
+  footer.site .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px}
+  .foot-brand{display:flex;flex-direction:column;gap:6px;max-width:360px;min-width:0}
+  .foot-brand b{font-family:"Cagliostro",serif;color:var(--cream-2);font-size:1.25rem;font-weight:400}
+  .foot-brand span{font-size:.92rem}
+  .foot-contact{display:flex;flex-direction:column;gap:6px;font-size:.95rem;min-width:0}
+  .foot-contact a{color:var(--honey);text-decoration:none;font-weight:700}
+  .foot-bottom{border-top:1px solid rgba(251,246,237,.15);margin-top:8px;padding-top:20px;font-size:.86rem;width:100%;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+  .foot-bottom a{color:var(--cream-2);text-decoration:underline;text-underline-offset:2px}
+
+  /* ---------- Reveal ---------- */
+  .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+  .reveal.in{opacity:1;transform:none}
+
+  /* ---------- Responsive ---------- */
+  @media (max-width:940px){
+    .story .wrap,.contact .wrap{grid-template-columns:1fr}
+    .story-media{order:-1}
+    .gal-grid{grid-template-columns:repeat(2,1fr)}
+    .svc-grid{grid-template-columns:repeat(2,1fr)}
+    .rev-grid{grid-template-columns:1fr;max-width:560px}
+  }
+  @media (max-width:760px){
+    .nav-links{display:none}
+    .trust .wrap{grid-template-columns:repeat(2,1fr);gap:20px}
+  }
+  @media (max-width:560px){
+    body{font-size:16px}
+    .brand-name{font-size:1.05rem;line-height:1.2;max-width:11em}
+    .brand-sub{font-size:.6rem}
+    .brand-mark{width:40px;height:40px}
+    .brand-mark svg{width:22px;height:22px}
+    .nav-cta .btn-txt-label{display:none}
+    .nav-cta .btn{padding-left:.95em;padding-right:.95em}
+    .svc-grid{grid-template-columns:1fr}
+    .hero-cta .btn{flex:1 1 auto}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{scroll-behavior:auto}
+    .reveal{transition:none;opacity:1;transform:none}
+    .btn,.svc,.gal-grid img{transition:none}
+  }
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="brand" href="#top" aria-label="Kenny's Auto Clinic home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M15.5 6.5a3.5 3.5 0 0 0-4.6 4.6L4 18l2 2 6.9-6.9a3.5 3.5 0 0 0 4.6-4.6l-2.2 2.2-2-.6-.6-2z"/><path d="M12 2v3M10.5 3.5h3"/></svg>
+      </span>
+      <span class="brand-text">
+        <span class="brand-name">Kenny's Auto Clinic</span>
+        <span class="brand-sub">Family-Owned &middot; Lakeland, FL</span>
+      </span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#services">Services</a>
+      <a href="#story">Our Shop</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Visit</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-ghost" href="sms:+18638607580" aria-label="Text Kenny's Auto Clinic">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        <span class="btn-txt-label">Text</span>
+      </a>
+      <a class="btn btn-primary" href="tel:+18638607580" aria-label="Call Kenny's Auto Clinic at (863) 860-7580">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.6A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+        <span>Call</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-label="Introduction">
+    <div class="hero-media">
+      <img src="https://images.unsplash.com/photo-1567251845299-f59a7e748228?auto=format&fit=crop&w=1600&q=80" alt="Mechanic in a dark shirt working under the raised hood of a car">
+    </div>
+    <div class="wrap hero-inner">
+      <div class="hero-grid">
+        <span class="badge"><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span> 4.9 &middot; 129 Google reviews</span>
+        <h1>The shop families trust with <span class="accent">an honest answer.</span></h1>
+        <p class="hero-lede">Kenny's Auto Clinic is a husband-and-wife repair shop on East Main Street in Lakeland &mdash; the folks parents send their college kids to when they want the truth about a car, not a scary sales pitch.</p>
+        <div class="hero-cta">
+          <a class="btn btn-honey" href="tel:+18638607580">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.6A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+            (863) 860-7580
+          </a>
+          <a class="btn btn-ghost" href="sms:+18638607580" style="color:#fff;border-color:rgba(255,253,249,.42)">Text the shop</a>
+        </div>
+        <div class="hero-meta">
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>1053 E Main St, Lakeland, FL</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l2 2 4-4"/><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/></svg>Second opinions welcome</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST STRIP -->
+  <div class="trust">
+    <div class="wrap">
+      <div class="trust-item"><span class="num">4.9&#9733;</span><span class="lbl">Google rating</span></div>
+      <div class="trust-item"><span class="num">129</span><span class="lbl">Customer reviews</span></div>
+      <div class="trust-item"><span class="num">Family</span><span class="lbl">Husband &amp; wife owned</span></div>
+      <div class="trust-item"><span class="num">Honest</span><span class="lbl">Diagnostics, every time</span></div>
+    </div>
+  </div>
+
+  <!-- SERVICES -->
+  <section class="services" id="services">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">What we do</span>
+        <h2>A straight diagnosis &mdash; then the repair you actually need.</h2>
+        <p>Whether it's a scary quote you want double-checked or the everyday upkeep that keeps a car healthy, bring it in. Not sure what's wrong? Call or text and we'll take a look before anyone touches a wrench.</p>
+      </div>
+      <div class="svc-grid">
+        <article class="svc reveal">
+          <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0-6 6c0 2 1 3.5 2.2 4.8.6.7.9 1.4.9 2.2v.5h5.8v-.5c0-.8.3-1.5.9-2.2C17 12.5 18 11 18 9a6 6 0 0 0-6-6z"/><path d="M9.5 20.5h5M10 22.5h4"/></svg></div>
+          <h3>Honest Diagnostics &amp; Second Opinions</h3>
+          <p>Got a quote that felt too big? We'll find out what's really wrong and tell you straight &mdash; including when the fix is small, or nothing at all.</p>
+        </article>
+        <article class="svc reveal">
+          <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M6 6v12M9 6v12M12 6v12M15 6v12M18 6v12"/><path d="M12 2v2M12 20v2"/></svg></div>
+          <h3>Radiators &amp; Cooling Systems</h3>
+          <p>Overheating, leaks, and cooling trouble that a Florida summer never forgives &mdash; radiators, hoses, and thermostats sorted so you don't get stranded.</p>
+        </article>
+        <article class="svc reveal">
+          <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L4 17l3 3 5.3-5.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.1-.4-.4-2.1z"/></svg></div>
+          <h3>General Auto Repair</h3>
+          <p>Belts, hoses, leaks, starting trouble, and the everyday wear that comes with the miles &mdash; the honest general repair that keeps your car on the road.</p>
+        </article>
+        <article class="svc reveal">
+          <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6l1 4-2 2v3l3 3v5H8v-5l3-3V9L9 7z"/></svg></div>
+          <h3>Routine Maintenance</h3>
+          <p>Oil changes, fluids, filters, and the scheduled upkeep that quietly prevents the big bills &mdash; done on time and explained plainly.</p>
+        </article>
+        <article class="svc reveal">
+          <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/></svg></div>
+          <h3>Brakes &amp; A/C</h3>
+          <p>Squeaks, shudders, and warm air blowing when it should be cold &mdash; brakes inspected and air conditioning brought back to life at a fair price.</p>
+        </article>
+        <article class="svc reveal">
+          <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l2 2 4-4"/><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/></svg></div>
+          <h3>Pre-Trip &amp; Used-Car Checks</h3>
+          <p>Sending a student back to school or buying used? A careful once-over and a plain answer on what needs attention now versus what can wait.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section class="story" id="story">
+    <div class="wrap">
+      <div class="story-copy reveal">
+        <span class="eyebrow">Our shop</span>
+        <h2>A family clinic for cars &mdash; run the way a small shop should be.</h2>
+        <p>Kenny's Auto Clinic is a husband-and-wife operation: Kenny does the fixing, and his wife keeps the whole place running &mdash; the scheduling, the updates, the little things that make a repair shop feel calm instead of chaotic.</p>
+        <p>Word of mouth is how most people find us. A neighbor sends a college kid whose old car "needs a whole new engine," and it turns out to be something small. An out-of-town uncle tells his niece, "Just take it to Kenny's." That kind of trust is the whole business &mdash; and it's why some folks have been coming here for more than twenty years.</p>
+        <div class="cat-note">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 10 4 5l3.5 2.5a7 7 0 0 1 9 0L20 5l-1 5"/><path d="M5 10v3a7 7 0 0 0 14 0v-3"/><path d="M9.5 14h.01M14.5 14h.01M11 16.5a1.5 1.5 0 0 0 2 0"/></svg>
+          <p>And yes &mdash; stop by and you'll probably be greeted by the friendly shop cats we keep fed out front. Regulars say they're part of what makes bringing the car in feel a little more like visiting family.</p>
+        </div>
+      </div>
+      <div class="story-media reveal">
+        <img src="https://images.unsplash.com/photo-1677230017881-a7bd1fb08d36?auto=format&fit=crop&w=900&q=80" alt="Mechanic's hands carefully inspecting a part over a clean engine bay" loading="lazy">
+        <div class="stamp"><b>20+ yrs</b><span>Of repeat customers</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="gallery">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Around the shop</span>
+        <h2>The kind of work &mdash; and welcome &mdash; you'll find here.</h2>
+      </div>
+      <span class="placeholder-tag reveal">
+        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 8v4M12 16h.01"/></svg>
+        Sample images &mdash; we'll swap in real photos of your shop, your team, and the cats
+      </span>
+      <div class="gal-grid">
+        <figure class="reveal"><img src="https://images.unsplash.com/photo-1684017882488-7cb7ad769fb6?auto=format&fit=crop&w=600&q=80" alt="Engine bay with a diagnostic screen and testing leads connected" loading="lazy"><figcaption>Honest diagnostics</figcaption></figure>
+        <figure class="reveal"><img src="https://images.unsplash.com/photo-1760804462190-82832c8eb582?auto=format&fit=crop&w=600&q=80" alt="Close-up of a vehicle's radiator and cooling core behind the front bumper" loading="lazy"><figcaption>Cooling &amp; radiators</figcaption></figure>
+        <figure class="reveal"><img src="https://images.unsplash.com/photo-1628222274353-0f7c1adf8d21?auto=format&fit=crop&w=600&q=80" alt="Mechanic's hands working carefully on an engine's internal components" loading="lazy"><figcaption>General repair</figcaption></figure>
+        <figure class="reveal"><img src="https://images.unsplash.com/photo-1773436428795-d0b451952049?auto=format&fit=crop&w=600&q=80" alt="Friendly orange tabby cat resting between two old wheels in the shade" loading="lazy"><figcaption>The resident shop cats</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="reviews" id="reviews">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">What neighbors say</span>
+        <h2>4.9 stars across 129 reviews.</h2>
+        <p>A few words from the folks who found the clinic and never went anywhere else.</p>
+      </div>
+      <div class="rev-grid">
+        <article class="rev reveal">
+          <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <blockquote>&ldquo;I'm an 18-year-old college student and another shop told me I needed a whole new engine. My uncle sent me here instead &mdash; turned out to be a small fix. They were completely honest with me when they didn't have to be.&rdquo;</blockquote>
+          <div class="who"><span class="avatar" aria-hidden="true">c</span><span><b>crexster</b><span>Google review</span></span></div>
+        </article>
+        <article class="rev reveal">
+          <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <blockquote>&ldquo;One of the last honest mechanics out there, and his wife is incredible &mdash; she keeps the whole place running. Even the cats on the property are friendly. A real family shop.&rdquo;</blockquote>
+          <div class="who"><span class="avatar" aria-hidden="true">L</span><span><b>Lee Turner</b><span>Google review</span></span></div>
+        </article>
+        <article class="rev reveal">
+          <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <blockquote>&ldquo;Been coming here more than 20 years. Best mechanic in the state of Florida &mdash; maybe the country. I won't take my vehicles anywhere else.&rdquo;</blockquote>
+          <div class="who"><span class="avatar" aria-hidden="true">Z</span><span><b>Zachary Lassiter</b><span>Google review</span></span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <div class="contact-card reveal">
+        <div>
+          <span class="eyebrow">Stop by or reach out</span>
+          <h2 style="margin-top:14px">Let's get you a straight answer.</h2>
+        </div>
+        <div class="contact-list">
+          <div class="contact-row">
+            <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.6A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></span>
+            <div><span class="t">Call or text</span><a href="tel:+18638607580">(863) 860-7580</a><small><a href="sms:+18638607580" style="font-weight:400;font-size:.9rem;color:var(--sage)">Prefer to text? Message us here &rarr;</a></small></div>
+          </div>
+          <div class="contact-row">
+            <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+            <div><span class="t">Find the clinic</span><span class="v">1053 E Main St, Lakeland, FL 33801</span><small>Serving Lakeland and the surrounding Polk County area.</small></div>
+          </div>
+          <div class="contact-row">
+            <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+            <div><span class="t">Hours</span><span class="v">Call or text ahead for today's hours</span><small>Give us a ring or a message and we'll get you scheduled.</small></div>
+          </div>
+        </div>
+        <div class="contact-cta">
+          <a class="btn btn-primary" href="tel:+18638607580">Call the clinic</a>
+          <a class="btn btn-honey" href="sms:+18638607580">Text us</a>
+          <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&query=Kenny%27s+Auto+Clinic+1053+E+Main+St+Lakeland+FL+33801" target="_blank" rel="noopener">Get directions</a>
+        </div>
+      </div>
+      <div class="map-wrap reveal">
+        <iframe title="Map to Kenny's Auto Clinic, 1053 E Main St, Lakeland, FL 33801" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=1053+E+Main+St,+Lakeland,+FL+33801&output=embed"></iframe>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-brand">
+      <b>Kenny's Auto Clinic</b>
+      <span>A family-run auto repair shop on East Main Street in Lakeland, Florida &mdash; honest diagnostics, real second opinions, and everyday repair done right.</span>
+    </div>
+    <div class="foot-contact">
+      <a href="tel:+18638607580">(863) 860-7580</a>
+      <a href="sms:+18638607580">Text us</a>
+      <span>1053 E Main St, Lakeland, FL 33801</span>
+    </div>
+    <div class="foot-bottom">
+      <span>&copy; <span id="yr">2026</span> Kenny's Auto Clinic LLC. All rights reserved.</span>
+      <span>Website by <a href="https://wilsoninnovations.net" target="_blank" rel="noopener">Wilson Innovations</a></span>
+    </div>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"AutoRepair",
+  "name":"Kenny's Auto Clinic",
+  "image":"https://images.unsplash.com/photo-1567251845299-f59a7e748228?auto=format&fit=crop&w=1200&q=80",
+  "url":"https://wilsonramstead.github.io/kennys-auto-clinic/",
+  "telephone":"+1-863-860-7580",
+  "address":{
+    "@type":"PostalAddress",
+    "streetAddress":"1053 E Main St",
+    "addressLocality":"Lakeland",
+    "addressRegion":"FL",
+    "postalCode":"33801",
+    "addressCountry":"US"
+  },
+  "areaServed":["Lakeland, FL","Polk County, FL"],
+  "aggregateRating":{
+    "@type":"AggregateRating",
+    "ratingValue":"4.9",
+    "reviewCount":"129"
+  },
+  "makesOffer":[
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Honest Diagnostics & Second Opinions"}},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Radiator & Cooling System Repair"}},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"General Auto Repair"}},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Routine Maintenance"}},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Brake & A/C Service"}}
+  ]
+}
+</script>
+
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  (function(){
+    var els = document.querySelectorAll('.reveal');
+    if(!('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+      els.forEach(function(e){e.classList.add('in');});
+      return;
+    }
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}
+      });
+    },{threshold:.14,rootMargin:'0px 0px -8% 0px'});
+    els.forEach(function(e){io.observe(e);});
+  })();
+</script>
+
+</body>
+</html>
